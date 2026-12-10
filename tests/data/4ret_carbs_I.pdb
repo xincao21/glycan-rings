@@ -1,0 +1,48 @@
+CRYST1  118.240  118.350  494.090  90.00  90.00  90.00 P 21 21 21    8
+HETATM    1  C1  GLC I   1     -39.557 -55.833  43.114  1.00176.32      I    C  
+HETATM    2  C2  GLC I   1     -39.911 -57.217  42.600  1.00169.92      I    C  
+HETATM    3  O2  GLC I   1     -38.812 -58.083  42.798  1.00169.08      I    O  
+HETATM    4  C3  GLC I   1     -40.248 -57.147  41.117  1.00165.72      I    C  
+HETATM    5  O3  GLC I   1     -41.507 -56.523  40.957  1.00163.25      I    O  
+HETATM    6  C4  GLC I   1     -39.196 -56.354  40.360  1.00163.90      I    C  
+HETATM    7  O4  GLC I   1     -37.941 -56.985  40.498  1.00162.66      I    O  
+HETATM    8  C5  GLC I   1     -39.115 -54.953  40.943  1.00165.79      I    C  
+HETATM    9  O5  GLC I   1     -39.894 -54.873  42.122  1.00171.94      I    O  
+HETATM   10  C6  GLC I   1     -39.598 -53.917  39.932  1.00162.81      I    C  
+HETATM   11  O6  GLC I   1     -38.462 -53.276  39.396  1.00162.70      I    O  
+HETATM   12  C1  FRU I   2     -38.143 -56.679  45.640  1.00187.27      I    C  
+HETATM   13  O1  FRU I   2     -39.360 -56.634  46.345  1.00188.10      I    O  
+HETATM   14  C2  FRU I   2     -37.948 -55.455  44.773  1.00185.92      I    C  
+HETATM   15  O2  FRU I   2     -38.177 -55.776  43.415  1.00183.88      I    O  
+HETATM   16  C3  FRU I   2     -36.544 -54.950  45.063  1.00185.95      I    C  
+HETATM   17  O3  FRU I   2     -35.812 -54.817  43.869  1.00189.48      I    O  
+HETATM   18  C4  FRU I   2     -36.722 -53.625  45.769  1.00178.47      I    C  
+HETATM   19  O4  FRU I   2     -35.988 -53.682  46.977  1.00171.57      I    O  
+HETATM   20  C5  FRU I   2     -38.214 -53.553  46.052  1.00182.51      I    C  
+HETATM   21  O5  FRU I   2     -38.861 -54.485  45.197  1.00186.76      I    O  
+HETATM   22  C6  FRU I   2     -38.837 -52.187  45.804  1.00183.12      I    C  
+HETATM   23  O6  FRU I   2     -40.239 -52.323  45.783  1.00183.41      I    O  
+CONECT    1    2    9   15
+CONECT    2    1    3    4
+CONECT    3    2
+CONECT    4    2    5    6
+CONECT    5    4
+CONECT    6    4    7    8
+CONECT    7    6
+CONECT    8    6    9   10
+CONECT    9    1    8
+CONECT   10    8   11
+CONECT   11   10
+CONECT   12   13   14
+CONECT   13   12
+CONECT   14   12   15   16   21
+CONECT   15   14    1
+CONECT   16   14   17   18
+CONECT   17   16
+CONECT   18   16   19   20
+CONECT   19   18
+CONECT   20   18   21   22
+CONECT   21   14   20
+CONECT   22   20   23
+CONECT   23   22
+END

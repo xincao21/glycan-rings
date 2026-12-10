@@ -1,0 +1,26 @@
+CRYST1   71.113   88.156  197.672  90.00  90.00  90.00 P 2 2 21      4
+HETATM    1  C1  FRU E   2      -0.329  18.133  77.966  1.00 47.40      E    C  
+HETATM    2  O1  FRU E   2       0.781  17.298  78.211  1.00 46.60      E    O  
+HETATM    3  C2  FRU E   2      -0.870  17.989  76.538  1.00 47.81      E    C  
+HETATM    4  O2  FRU E   2      -1.244  19.259  76.045  1.00 47.82      E    O  
+HETATM    5  C3  FRU E   2      -2.108  17.099  76.476  1.00 47.97      E    C  
+HETATM    6  O3  FRU E   2      -3.295  17.823  76.712  1.00 48.21      E    O  
+HETATM    7  C4  FRU E   2      -2.060  16.572  75.056  1.00 48.09      E    C  
+HETATM    8  O4  FRU E   2      -2.712  15.328  74.926  1.00 48.34      E    O  
+HETATM    9  C5  FRU E   2      -0.564  16.442  74.816  1.00 47.93      E    C  
+HETATM   10  O5  FRU E   2       0.073  17.400  75.650  1.00 47.80      E    O  
+HETATM   11  C6  FRU E   2      -0.193  16.662  73.359  1.00 47.76      E    C  
+HETATM   12  O6  FRU E   2       0.961  15.896  73.109  1.00 47.71      E    O  
+CONECT    1    2    3
+CONECT    2    1
+CONECT    3    1    4    5   10
+CONECT    4    3
+CONECT    5    3    6    7
+CONECT    6    5
+CONECT    7    5    8    9
+CONECT    8    7
+CONECT    9    7   10   11
+CONECT   10    3    9
+CONECT   11    9   12
+CONECT   12   11
+END

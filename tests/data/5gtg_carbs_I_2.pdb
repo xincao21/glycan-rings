@@ -1,0 +1,25 @@
+HETATM    1  C1  GLC I   2      -7.009 -30.443  23.390  0.80 21.28           C  
+HETATM    2  O1  GLC I   2      -6.450 -29.119  23.579  0.80 21.35           O  
+HETATM    3  C2  GLC I   2      -7.526 -31.001  24.689  0.80 22.53           C  
+HETATM    4  O2  GLC I   2      -7.870 -30.017  25.638  0.80 22.09           O  
+HETATM    5  C3  GLC I   2      -6.702 -32.124  25.292  0.80 25.45           C  
+HETATM    6  O3  GLC I   2      -7.584 -33.293  25.192  0.80 26.71           O  
+HETATM    7  C4  GLC I   2      -5.335 -32.471  24.627  0.80 22.96           C  
+HETATM    8  O4  GLC I   2      -4.224 -32.070  25.479  0.80 22.96           O  
+HETATM    9  C5  GLC I   2      -4.937 -31.730  23.341  0.80 22.73           C  
+HETATM   10  O5  GLC I   2      -6.102 -31.386  22.712  0.80 20.12           O  
+HETATM   11  C6  GLC I   2      -4.050 -32.530  22.363  0.80 21.63           C  
+HETATM   12  O6  GLC I   2      -4.090 -31.972  21.037  0.80 20.15           O  
+CONECT    1    2    3   10
+CONECT    2    1
+CONECT    3    1    4    5
+CONECT    4    3
+CONECT    5    3    6    7
+CONECT    6    5
+CONECT    7    5    8    9
+CONECT    8    7
+CONECT    9    7   10   11
+CONECT   10    1    9
+CONECT   11    9   12
+CONECT   12   11
+END
